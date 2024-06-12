@@ -7,3 +7,4 @@
 *.ot filter=lfs diff=lfs merge=lfs -text
 *.onnx filter=lfs diff=lfs merge=lfs -text
 pytorch_model.safetensors filter=lfs diff=lfs merge=lfs -text
+t5xxl_fp8_e4m3fn.safetensors filter=lfs diff=lfs merge=lfs -text
